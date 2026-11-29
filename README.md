@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**altep-code/altep-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Altep (currently anonymizing myself until I need to actually disclose my real name).
+I started taking interest in complex stuff a while back, just before COVID.
+I like programming (obviously), electronics, and repairing stuff.
 
-Here are some ideas to get you started:
+Currently in a BTS SIO (in France), heading for the SLAM option.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+My current experiences:
+
+- Godot 4 (GDScript 2)
+  - Basics: Acquired
+  - Shaders: Learning
+  - GDExtension: Trying to learn (via gdext / Rust)
+  - Compute Shaders: Getting Started
+- Web 
+  - Basics (no framework): Acquired
+  - Next.js: Trying to learn
+  - PHP: Going to learn later in classes
